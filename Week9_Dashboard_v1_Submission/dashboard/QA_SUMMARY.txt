@@ -1,0 +1,18 @@
+Dashboard v1 QA summary
+Date: 2026-12-15
+
+Orders loaded: 600
+Data range: 2023-01-02 to 2024-12-31
+Baseline GMV: INR 3,968,829,214.20
+Baseline on-time delivery: 77.50%
+Embedded dashboard JSON validation: PASS (strict JSON; no NaN/Infinity tokens)
+JavaScript syntax check: PASS (node --check)
+Functional smoke test: PASS (600 all-time orders; 289 for 2024; 22 for 2024 + Chemicals; reset returns 600)
+External peer review: PENDING - must share published dashboard with one peer and record real feedback.
+
+Internal review checklist:
+- KPI units and definitions are shown.
+- Year and category filters recalculate order-level KPIs and charts.
+- Cohort cells that are not observable are marked with an em dash.
+- Data-quality anomalies and lead-scoring limitations are shown.
+- No external peer feedback has been invented.

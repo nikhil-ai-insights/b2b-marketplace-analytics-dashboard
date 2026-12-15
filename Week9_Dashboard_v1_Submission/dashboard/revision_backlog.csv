@@ -1,0 +1,9 @@
+revision_id,item,priority_or_area,action_taken_or_plan,status,source
+REV-01,"Add explicit KPI units (INR crore/lakh, %, days, months)",Clarity,Implemented in v1,Done,Internal QA
+REV-02,Keep order GMV distinct from customer-profile reported revenue,Metric integrity,Separate labels and KPI register,Done,Internal QA
+REV-03,"Mark non-observable cohort cells as unavailable, not zero",Interpretation,Em dash + explanatory note,Done,Internal QA
+REV-04,Display data quality anomalies and limitations beside KPIs,Trustworthiness,Quality and readiness panels,Done,Internal QA
+REV-05,Provide year and order-category filters,Usability,Interactive filters recalculate order KPIs and charts,Done,Functional QA
+REV-06,Add responsive layout for smaller screens,Accessibility,Responsive CSS breakpoints added,Done,Code QA
+REV-07,Collect peer comments and agree revisions,Peer review,Awaiting one external peer review,Pending,Peer feedback required
+REV-08,Apply accepted peer suggestions and publish v1.1 if needed,Iteration,To be updated after review,Pending,Peer feedback required

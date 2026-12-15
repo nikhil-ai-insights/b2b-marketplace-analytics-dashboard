@@ -1,0 +1,18 @@
+Subject: Quick peer review request - B2B Marketplace Analytics Dashboard v1
+
+Hi,
+
+I have built v1 of a B2B Marketplace Analytics dashboard for an internship milestone. Could you spend 5-10 minutes reviewing it and share honest feedback?
+
+Dashboard link: [PASTE YOUR GITHUB PAGES URL]
+
+Please comment on:
+1. Are the KPI labels, units and definitions clear?
+2. Are the year/category filters easy to use and do the charts make sense?
+3. Which chart or insight is most useful?
+4. What is confusing, missing or difficult to interpret?
+5. What are the top 2-3 improvements you would prioritise?
+
+Please send back at least two strengths and two suggested improvements. I will record your feedback and update the revision list before submitting the final milestone.
+
+Thank you!

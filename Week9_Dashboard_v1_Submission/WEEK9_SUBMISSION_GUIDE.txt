@@ -1,0 +1,32 @@
+WEEK 9 - DASHBOARD V1 SUBMISSION GUIDE
+
+1) GitHub repository
+   - Put the root index.html from this package in the repository root.
+   - Also upload the dashboard/ folder, tests/test_dashboard_smoke.js and the reports PDF.
+   - Commit the changes.
+
+2) Publish the dashboard
+   - Open GitHub repository Settings -> Pages.
+   - Build and deployment: Deploy from a branch.
+   - Branch: main; Folder: /(root); Save.
+   - Once deployment is complete, copy the actual Pages URL:
+     https://<github-username>.github.io/<repository-name>/
+
+3) Milestone form
+   - Your Work / Summary: paste the summary supplied in the ChatGPT response.
+   - Live URL / Repository Link: paste the real GitHub Pages URL (not the repository root URL).
+   - Upload File: upload reports/Week9_Dashboard_v1_Overview.pdf (about 170 KB).
+
+4) Peer review (still required)
+   - Send dashboard/peer_review_request.txt to one peer after the Pages URL is live.
+   - Ask them for at least two strengths and two improvement suggestions.
+   - Enter their actual name/date/comments in dashboard/peer_review_log.csv.
+   - Update dashboard/revision_backlog.csv with accepted changes.
+   - Do not treat internal QA as external peer feedback.
+
+5) QA
+   - Run: node tests/test_dashboard_smoke.js
+   - Expected output: PASS - dashboard renders and filters correctly.
+
+Important data note:
+The supplied datasets do not contain lead-level conversion labels or the five requested lead predictors. Lead-model AUC and false-positive rate are not calculable and are explicitly marked as such in the dashboard.
